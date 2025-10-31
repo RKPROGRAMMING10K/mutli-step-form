@@ -125,7 +125,7 @@ Make sure you have the following installed:
 
 ```bash
 # Clone this repository
-git clone https://github.com/yourusername/multi-step-form.git
+git clone https://github.com/RKPROGRAMMING10K/mutli-step-form.git
 
 # Navigate to project directory
 cd multi-step-form
@@ -298,7 +298,7 @@ If you found this project helpful, please consider giving it a ⭐️!
 
 ## 📧 Contact
 
-**Project Link:** [https://github.com/yourusername/multi-step-form](https://github.com/yourusername/multi-step-form)
+**Project Link:** [https://github.com/RKPROGRAMMING10K/multi-step-form](https://github.com/RKPROGRAMMING10K/multi-step-form)
 
 ---
 
